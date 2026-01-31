@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sorbet Coco Caribbean – Coconut Sorbet Experience</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      color: #2f2f2f;
+      background-color: #fffaf4;
+    }
+
+    .lang-switch {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+    }
+
+    .lang-switch button {
+      background: rgba(255,255,255,0.85);
+      border: none;
+      padding: 8px 14px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-left: 5px;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+      url('https://images.unsplash.com/photo-1505253216365-41f6f00a8d91') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 3rem;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      max-width: 700px;
+      margin: 20px auto 30px;
+    }
+
+    .btn {
+      padding: 15px 30px;
+      background-color: #ffb703;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 30px;
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.3rem;
+      margin-bottom: 40px;
+      color: #b3541e;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .contact {
+      background-color: #fbe8d3;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    footer {
+      background-color: #3a1f0e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="lang-switch">
+    <button onclick="setLang('fr')">FR</button>
+    <button onclick="setLang('en')">EN</button>
+  </div>
+
+  <h1 data-fr="Sorbet Coco Traditionnel Caribbean"
+      data-en="Traditional Caribbean Coconut Sorbet">
+  </h1>
+
+  <p data-fr="Offrez à vos invités une expérience authentique des Antilles avec notre sorbetière artisanale et nos hostesses en tenue traditionnelle."
+     data-en="Treat your guests to an authentic Caribbean experience with our traditional coconut sorbet and professional hostesses in Creole attire.">
+  </p>
+
+  <a href="#contact" class="btn"
+     data-fr="Demander un devis"
+     data-en="Request a quote">
+  </a>
+</header>
+
+<section>
+  <h2 data-fr="Une animation unique et gourmande"
+      data-en="A unique and delicious experience">
+  </h2>
+
+  <div class="features">
+    <div class="card">
+      <h3 data-fr="🥥 Sorbet coco artisanal"
+          data-en="🥥 Handmade coconut sorbet"></h3>
+      <p data-fr="Préparé à l’ancienne avec de la noix de coco fraîche et des épices locales."
+         data-en="Made the traditional way with fresh coconut and Caribbean spices."></p>
+    </div>
+
+    <div class="card">
+      <h3 data-fr="👩🏽‍🍳 Hostess professionnelle"
+          data-en="👩🏽‍🍳 Professional hostess"></h3>
+      <p data-fr="Service assuré par une hostess souriante en tenue traditionnelle."
+         data-en="Service provided by a friendly hostess in traditional Caribbean outfit."></p>
+    </div>
+
+    <div class="card">
+      <h3 data-fr="🎉 Tous vos événements"
+          data-en="🎉 All your events"></h3>
+      <p data-fr="Mariages, anniversaires, soirées privées, événements d’entreprise."
+         data-en="Weddings, birthdays, private parties, corporate events."></p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 data-fr="Contact & Devis"
+      data-en="Contact & Quotation"></h2>
+
+  <p data-fr="Indiquez-nous la date, le lieu et le nombre d’invités."
+     data-en="Tell us the date, location and number of guests."></p>
+
+  <p>Email : contact@sorbetcoco-caribbean.com</p>
+  <p>Phone : +33 6 00 00 00 00</p>
+</section>
+
+<footer>
+  © 2026 – Sorbet Coco Caribbean
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-fr]').forEach(el => {
+      el.textContent = el.getAttribute('data-' + lang);
+    });
+  }
+
+  // Langue par défaut
+  setLang('fr');
+</script>
+
+</body>
+</html>
